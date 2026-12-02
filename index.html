@@ -303,7 +303,7 @@
   <section class="doc" id="privacy">
     <div class="doc-kicker">Legal &middot; Data handling</div>
     <h2>Privacy Policy</h2>
-    <p class="doc-updated">Last updated August 19, 2026</p>
+    <p class="doc-updated">Last updated December 2, 2026</p>
 
     <p>
       This policy covers the data Paracano Uploader accesses through Google APIs, and how
@@ -313,22 +313,35 @@
 
     <h3>What this tool accesses</h3>
     <p>
-      When I sign in with a Google Account, Paracano Uploader requests permission to
-      upload videos to that account's YouTube channel. It requests no other permission.
+      When I sign in with the Google Account that owns one of my channels, Paracano Uploader
+      requests only the permissions below, and uses them only on that channel.
     </p>
     <div class="scope-list">
       <div class="scope-item">
         <span class="mono">youtube.upload</span>
-        <span>Upload a video file, with a title and description, to the connected channel.</span>
+        <span>Upload my own finished video, with title and description, as private with a scheduled publish time.</span>
+      </div>
+      <div class="scope-item">
+        <span class="mono">youtube.force-ssl</span>
+        <span>Manage my own videos: move the publish time of my scheduled videos, set tags, add localized titles/descriptions and translated caption tracks.</span>
+      </div>
+      <div class="scope-item">
+        <span class="mono">youtube.readonly</span>
+        <span>Read my own channel and video details (e.g. view counts) to confirm uploads and plan future videos.</span>
+      </div>
+      <div class="scope-item">
+        <span class="mono">yt-analytics.readonly</span>
+        <span>Read my own channel's analytics (e.g. average view duration) to improve future videos.</span>
       </div>
     </div>
 
     <h3>How the data is used</h3>
     <p>
-      The only thing this scope is used for is publishing videos I have already produced to
-      channels I own. Nothing accessed through the API is used for advertising, analytics,
-      profiling, or any purpose beyond the upload itself. No data collected through the
-      YouTube API is shared, sold, or transferred to any third party.
+      These permissions are used only to publish and manage videos I have produced on channels
+      I own, and to read my own channels' statistics so I can make better videos. Nothing
+      accessed through the API is used for advertising or profiling, and no data about other
+      YouTube users is collected. No data collected through the YouTube API is shared, sold,
+      or transferred to any third party.
     </p>
 
     <h3>Where the data lives</h3>
@@ -375,7 +388,7 @@
   <section class="doc" id="terms">
     <div class="doc-kicker">Legal &middot; Usage terms</div>
     <h2>Terms of Service</h2>
-    <p class="doc-updated">Last updated August 19, 2026</p>
+    <p class="doc-updated">Last updated December 2, 2026</p>
 
     <p>
       Paracano Uploader is a personal automation tool, built, operated, and used solely by
